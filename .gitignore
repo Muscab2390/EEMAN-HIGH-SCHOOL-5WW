@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+backups/
+*.backup
+*.dump
+*.log
+__pycache__/
+.supabase/
+supabase/.temp/
